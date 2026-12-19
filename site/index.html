@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Signature Auto · La bonne voiture, ou vous ne payez pas le reste · Strasbourg</title>
+<meta name="description" content="Signature Auto cherche votre voiture dans toute la France, vérifie chaque exemplaire et négocie. De 49 à 199&nbsp;€, 30&nbsp;% à la commande, le reste seulement si vous achetez. Strasbourg.">
+<meta property="og:title" content="Signature Auto · La bonne voiture, ou vous ne payez pas le reste">
+<meta property="og:description" content="On cherche votre voiture dans toute la France, on vérifie son passé et on négocie. De 49 à 199&nbsp;€. Strasbourg.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="media/hall/film-pose.webp">
+<meta name="theme-color" content="#0B2145">
+<link rel="icon" href="media/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hall/film-debut.webp">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"Signature Auto","description":"Recherche de voiture sur mesure : tri des annonces, vérification de l’historique, négociation","address":{"@type":"PostalAddress","addressLocality":"Strasbourg","postalCode":"67000","addressCountry":"FR"},"telephone":"+33749875951","email":"achille.didier.672@gmail.com","areaServed":"FR","openingHours":"Mo-Sa 09:30-12:00, Mo-Sa 14:00-19:00","founder":[{"@type":"Person","name":"Tom Prince"},{"@type":"Person","name":"Achille Didier"}],"sameAs":["https://www.instagram.com/signatureauto953/"]}
+</script>
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="barre">
+  <a class="marque" href="#haut"><img src="media/logo/logo-papier.svg" alt="Signature Auto" width="579" height="124"></a>
+  <nav aria-label="Navigation principale">
+    <a href="#methode">La méthode</a>
+    <a href="#dossier-type">Le dossier</a>
+    <a href="#formules">Les prix</a>
+    <a href="#questions">Questions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="tel" href="tel:+33749875951"><span>Appeler</span> 07 49 87 59 51</a>
+  <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="menu-p">Menu</button>
+  <div class="menu-p" id="menu-p" hidden>
+    <a href="#methode">La méthode</a><a href="#dossier-type">Le dossier</a><a href="#formules">Les prix</a><a href="#recherche">Ma demande</a><a href="#questions">Questions</a><a href="#contact">Contact</a><a class="menu-tel" href="tel:+33749875951">Appeler 07 49 87 59 51</a>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- 1. Les trois premières secondes : ce qu'on fait, ce que ça coûte, par où commencer -->
+<section class="ouverture" id="haut" aria-labelledby="titre">
+  <picture class="ouverture-image">
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/hall/film-pose.webp">
+    <img src="media/hall/film-debut.webp" alt="Une sportive bleue dans un hall d’exposition sombre (image 3D)" width="1600" height="900">
+  </picture>
+  <video class="ouverture-film" id="film-approche" muted playsinline preload="none" poster="media/hall/film-debut.webp" aria-hidden="true" data-src="media/hall/film-approche" width="1600" height="900"></video>
+  <video class="ouverture-film" id="film-tour" muted loop playsinline preload="none" poster="media/hall/film-pose.webp" aria-hidden="true" data-src="media/hall/film-tour" width="1600" height="900" hidden></video>
+  <div class="ouverture-texte">
+    <h1 id="titre"><span>La bonne voiture.</span> Vérifiée avant vous.</h1>
+    <p class="chapo">Vous nous dites quelle voiture d’occasion vous voulez. On la cherche dans toute la France, on vérifie son passé, et on vous présente les bonnes. À partir de 49&nbsp;€.</p>
+    <form class="depart" id="depart" action="#recherche">
+      <label for="depart-modele">Laquelle voulez-vous ?</label>
+      <div class="depart-ligne">
+        <input id="depart-modele" name="modele" placeholder="Par exemple : 911 type 997, BMW M3 E46" autocomplete="off">
+        <button class="bouton" type="submit">Trouvez-la-moi</button>
+      </div>
+    </form>
+    <ul class="garanties">
+      <li>70&nbsp;% payés seulement si vous achetez</li>
+      <li>Un dossier de contrôle par voiture</li>
+      <li>Achille ou Tom vous rappelle, pas un robot</li>
+    </ul>
+  </div>
+</section>
+
+<a class="bandeau-prix" href="#formules" aria-label="Voir les trois formules">
+  <span>Essentielle <b>49&nbsp;€</b></span><span>Complète <b>99&nbsp;€</b></span><span>Premium <b>199&nbsp;€</b></span>
+  <em>30&nbsp;% aujourd’hui. Le reste seulement si vous achetez.</em>
+</a>
+
+<!-- 2. La méthode -->
+<section class="methode" id="methode" aria-labelledby="titre-methode">
+  <h2 id="titre-methode">Vous décrivez. On fait le reste.</h2>
+  <p class="cest-quoi">Signature Auto est un service de recherche de voiture d’occasion. On ne vend pas de voitures : on trouve la vôtre, on la contrôle, et vous l’achetez directement au vendeur.</p>
+  <ol class="etapes">
+    <li><h3>Vous décrivez</h3><p>Le modèle, le budget, ce qui est rédhibitoire. Trois écrans ou un coup de fil.</p></li>
+    <li><h3>On trie</h3><p>Toutes les annonces de France, lues une par une. Les douteuses sont écartées tout de suite.</p></li>
+    <li><h3>On vérifie</h3><p>Historique, factures, kilométrage, photos exigées du vendeur. Avant de vous déranger.</p></li>
+    <li><h3>Vous signez</h3><p>Vous allez la voir en sachant tout d’elle. Avec Premium, on vous aide aussi à négocier le prix.</p></li>
+  </ol>
+</section>
+
+<section class="apport" aria-labelledby="titre-apport">
+  <h2 id="titre-apport">Ce que vous y gagnez.</h2>
+  <ul>
+    <li><strong>Vos soirées</strong><span>On lit les annonces à votre place, dans toute la France. Vous ne voyez que celles qui valent le coup.</span></li>
+    <li><strong>Vos kilomètres</strong><span>Une voiture douteuse est écartée avant que vous preniez la route.</span></li>
+    <li><strong>Votre argent</strong><span>Vous savez ce que vaut la voiture, et ce qui cloche, avant d’en parler au vendeur.</span></li>
+  </ul>
+</section>
+
+<figure class="bande">
+  <img src="media/hall/three4r.webp" alt="L’arrière d’une sportive bleue dans le hall (image 3D)" width="1920" height="1080" loading="lazy">
+  <figcaption>Une annonce montre le beau côté. Nous, on fait le tour.</figcaption>
+  <a class="bande-lien" href="#dossier-type">Voir un dossier de contrôle</a>
+  <a class="bulle" id="bulle" href="#dossier-type" aria-hidden="true" tabindex="-1">Voir le dossier</a>
+</figure>
+
+<!-- 3. Le dossier : ce que les autres ne montrent pas -->
+<section class="dossier-type" id="dossier-type" aria-labelledby="titre-dossier">
+  <div class="dossier-texte">
+    <h2 id="titre-dossier">Pas de dossier, pas de voiture.</h2>
+    <p>Chaque voiture qu’on vous présente arrive avec sa fiche de contrôle. Un point louche ? Elle sort de la liste avant que vous fassiez 300 km pour rien.</p>
+    <div class="constat">
+      <p><strong>4 sur 10</strong> voitures contrôlées avaient un sinistre caché. L’annonce ne le dit pas.</p>
+      <p><strong>61 166 km</strong> effacés en moyenne sur un compteur trafiqué.</p>
+      <p class="astuce">Vous voulez vérifier seul ? Commencez par <a href="https://histovec.interieur.gouv.fr/" rel="noopener">HistoVec</a>, le site officiel et gratuit de l’État : demandez le rapport au vendeur avant de vous déplacer.</p>
+      <p class="source">Voitures contrôlées par carVertical en 2026 : 39,88&nbsp;% avec un sinistre, 3,22&nbsp;% avec un compteur trafiqué, 61 166 km effacés en moyenne sur ces compteurs. Cité par L’argus, 1er décembre 2026.</p>
+    </div>
+  </div>
+  <figure class="fiche" aria-label="Exemple de dossier">
+    <div class="fiche-tete">
+      <p><strong>Dossier de contrôle</strong> Exemple de présentation</p>
+      <img class="tampon" src="media/logo/signe-papier.svg" alt="" width="232" height="232">
+    </div>
+    <img class="fiche-photo" src="media/hall/side.webp" alt="Profil d’une sportive bleue (image 3D)" width="1920" height="1080" loading="lazy">
+    <dl>
+      <div><dt>Historique HistoVec</dt><dd class="ok">2 propriétaires, aucun sinistre</dd></div>
+      <div><dt>Kilométrage</dt><dd class="ok">Cohérent avec les 4 derniers contrôles techniques</dd></div>
+      <div><dt>Entretien</dt><dd class="attention">Une facture manque, demandée au vendeur</dd></div>
+      <div><dt>Photos</dt><dd class="ok">Bas de caisse, pneus, intérieur, compteur</dd></div>
+      <div><dt>Prix</dt><dd class="attention">Au-dessus des annonces comparables, à négocier</dd></div>
+    </dl>
+    <figcaption>Exemple, pas une voiture à vendre.</figcaption>
+  </figure>
+</section>
+
+<!-- La garantie : le risque est pour nous -->
+<section class="garantie" aria-labelledby="titre-garantie">
+  <h2 id="titre-garantie">Pas d’achat, pas de solde.</h2>
+  <p>Vous réglez 30&nbsp;% pour qu’on se mette au travail : 14,70&nbsp;€, 29,70&nbsp;€ ou 59,70&nbsp;€ selon la formule. Le solde n’est dû que le jour où vous achetez une voiture qu’on vous a présentée. Sinon, on en reste là.</p>
+  <a class="bouton" href="#recherche">Trouver ma voiture</a>
+</section>
+
+<!-- 4. Les prix -->
+<section class="formules" id="formules" aria-labelledby="titre-formules">
+  <div class="formules-tete">
+    <h2 id="titre-formules">Dès 49&nbsp;€. Prix fixe.</h2>
+    <p>Vous payez 30&nbsp;% pour démarrer. Les 70&nbsp;% restants, seulement si vous achetez une voiture qu’on vous a présentée. Sinon, vous ne nous devez plus rien.</p>
+  </div>
+  <div class="bascule-ligne">
+    <span id="b-tout">Le prix total</span>
+    <button class="bascule" id="bascule" type="button" role="switch" aria-checked="false" aria-label="Afficher ce que je paie aujourd’hui"><span class="bascule-pouce"></span></button>
+    <span id="b-auj">Ce que je paie aujourd’hui</span>
+  </div>
+  <div class="formules-grille">
+    <article class="formule">
+      <h3>Essentielle</h3>
+      <p class="prix" data-tout="49&nbsp;€" data-auj="14,70&nbsp;€">49&nbsp;€</p>
+      <p class="partage" data-tout="14,70&nbsp;€ aujourd’hui, 34,30&nbsp;€ si vous achetez." data-auj="aujourd’hui. Puis 34,30&nbsp;€ si vous achetez, soit 49&nbsp;€ en tout.">14,70&nbsp;€ aujourd’hui, 34,30&nbsp;€ si vous achetez.</p>
+      <ul><li>Recherche selon vos critères</li><li>Un dossier de contrôle par voiture</li><li>3 à 5 annonces sélectionnées</li><li>Comparaison des véhicules</li></ul>
+      <a class="bouton bouton-creux" href="#recherche" data-formule="Essentielle · 49&nbsp;€">Je prends Essentielle</a>
+    </article>
+    <article class="formule formule-mise">
+      <h3>Complète</h3>
+      <p class="prix" data-tout="99&nbsp;€" data-auj="29,70&nbsp;€">99&nbsp;€</p>
+      <p class="partage" data-tout="29,70&nbsp;€ aujourd’hui, 69,30&nbsp;€ si vous achetez." data-auj="aujourd’hui. Puis 69,30&nbsp;€ si vous achetez, soit 99&nbsp;€ en tout.">29,70&nbsp;€ aujourd’hui, 69,30&nbsp;€ si vous achetez.</p>
+      <ul><li>Recherche approfondie</li><li>Un dossier de contrôle par voiture</li><li>Jusqu’à 10 annonces sélectionnées</li><li>Contact avec les vendeurs</li><li>Comparatif détaillé</li></ul>
+      <a class="bouton" href="#recherche" data-formule="Complète · 99&nbsp;€">Je prends Complète</a>
+    </article>
+    <article class="formule">
+      <h3>Premium</h3>
+      <p class="prix" data-tout="199&nbsp;€" data-auj="59,70&nbsp;€">199&nbsp;€</p>
+      <p class="partage" data-tout="59,70&nbsp;€ aujourd’hui, 139,30&nbsp;€ si vous achetez." data-auj="aujourd’hui. Puis 139,30&nbsp;€ si vous achetez, soit 199&nbsp;€ en tout.">59,70&nbsp;€ aujourd’hui, 139,30&nbsp;€ si vous achetez.</p>
+      <ul><li>Recherche personnalisée approfondie</li><li>Un dossier de contrôle par voiture</li><li>Présélection des meilleurs véhicules</li><li>Aide à la négociation</li><li>Accompagnement jusqu’à la mise en relation</li></ul>
+      <a class="bouton bouton-creux" href="#recherche" data-formule="Premium · 199&nbsp;€">Je prends Premium</a>
+    </article>
+  </div>
+  <table class="compare">
+    <caption>Ce que contient chaque formule</caption>
+    <thead><tr><td></td><th scope="col">Essentielle</th><th scope="col">Complète</th><th scope="col">Premium</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Dossier de contrôle pour chaque voiture</th><td class="oui">Oui</td><td class="oui">Oui</td><td class="oui">Oui</td></tr>
+      <tr><th scope="row">Annonces sélectionnées pour vous</th><td>3 à 5</td><td>Jusqu’à 10</td><td>Les meilleures, présélectionnées</td></tr>
+      <tr><th scope="row">Comparaison des voitures</th><td class="oui">Oui</td><td class="oui">Détaillée</td><td class="oui">Détaillée</td></tr>
+      <tr><th scope="row">On contacte les vendeurs</th><td class="non">Non</td><td class="oui">Oui</td><td class="oui">Oui</td></tr>
+      <tr><th scope="row">Aide à la négociation</th><td class="non">Non</td><td class="non">Non</td><td class="oui">Oui</td></tr>
+      <tr><th scope="row">Accompagnement jusqu’à la mise en relation</th><td class="non">Non</td><td class="non">Non</td><td class="oui">Oui</td></tr>
+    </tbody>
+  </table>
+  <div class="marche">
+    <h3>Ce que coûte une recherche ailleurs</h3>
+    <table>
+      <tbody>
+        <tr><th scope="row" class="sans-coupure">Signature&nbsp;Auto</th><td>49 à 199&nbsp;€</td></tr>
+        <tr><th scope="row">Un forfait au succès</th><td>990&nbsp;€</td></tr>
+        <tr><th scope="row">Un forfait puis des honoraires</th><td>99 à 249&nbsp;€, puis 590 à 1 290&nbsp;€</td></tr>
+        <tr><th scope="row">Une commission sur la voiture</th><td>3 à 8&nbsp;% du prix</td></tr>
+      </tbody>
+    </table>
+    <p class="source">Tarifs publics de quatre services français de recherche automobile, relevés le 19 décembre 2026. Les prestations varient d’un service à l’autre (inspection sur place, livraison). Le prix de la voiture se règle toujours directement au vendeur. <a href="conditions.html">Nos conditions de vente</a>.</p>
+  </div>
+</section>
+
+<!-- 5. La demande : la voiture d'abord, vous à la fin -->
+<section class="recherche" id="recherche" aria-labelledby="titre-recherche">
+  <div class="recherche-tete">
+    <h2 id="titre-recherche">Dites-nous laquelle.</h2>
+    <p>Trois écrans. La voiture d’abord, vos coordonnées à la fin. Vous ne payez rien ici.</p>
+    <p class="ou">Pas envie d’écrire ? <a href="tel:+33749875951">Appelez le 07 49 87 59 51</a></p>
+    <ol class="ensuite" aria-label="Ce qui se passe ensuite">
+      <li><strong>Vous envoyez.</strong> En un clic, depuis ce formulaire.</li>
+      <li><strong>On vous rappelle.</strong> Achille ou Tom, aux heures d’ouverture.</li>
+      <li><strong>On choisit la formule ensemble.</strong> Vous réglez les 30&nbsp;%.</li>
+      <li><strong>Vous recevez les voitures.</strong> Chacune avec son dossier.</li>
+    </ol>
+  </div>
+  <form id="questionnaire" class="questionnaire" name="demande" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="adresse-web" novalidate>
+    <input type="hidden" name="form-name" value="demande">
+    <p class="piege" aria-hidden="true"><label>Ne pas remplir <input name="adresse-web" tabindex="-1" autocomplete="off"></label></p>
+    <textarea name="Demande complète" id="demande-complete" hidden></textarea>
+    <div class="onglets" id="onglets" role="tablist" aria-label="Étapes de la demande">
+      <button type="button" role="tab">La voiture</button><button type="button" role="tab">Vos critères</button><button type="button" role="tab">Vous</button>
+      <span class="onglet-trait" aria-hidden="true"></span>
+    </div>
+    <p class="etape-nom" id="etape-nom" aria-live="polite"></p>
+
+    <fieldset class="etape" data-nom="La voiture">
+      <legend>La voiture</legend>
+      <label class="champ">Marque et modèle<input name="Modèles" id="modeles" autocomplete="off" placeholder="Par exemple : Porsche 911 type 997"></label>
+      <label class="champ">Budget maximum pour la voiture<input name="Budget maximum" inputmode="numeric" placeholder="En euros"></label>
+      <div class="q"><p class="q-titre" id="q1">Type de voiture <em>plusieurs choix possibles</em></p>
+        <div class="choix" role="group" aria-labelledby="q1" data-multi data-champ="Type de véhicule">
+          <button type="button">Collection</button><button type="button">Youngtimer</button><button type="button">Sportive ou GT récente</button><button type="button">Prestige</button><button type="button">Atypique (import, série limitée)</button><button type="button">Récente du quotidien</button><button type="button">Je ne sais pas encore</button>
+        </div></div>
+      <button type="button" class="coeur" id="coeur" aria-pressed="false">
+        <svg viewBox="0 0 48 44" width="48" height="44" aria-hidden="true"><defs><clipPath id="cc"><path d="M24 42S3 29 3 14.5C3 7.6 8.4 3 14.2 3c4 0 7.600 2.100 9.800 5.600C26.200 5.100 29.800 3 33.800 3 39.600 3 45 7.600 45 14.500 45 29 24 42 24 42z"/></clipPath></defs><g clip-path="url(#cc)"><rect width="48" height="44" fill="#27477a"/><g class="coeur-eau"><path d="M-48 0q6-5 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0v60h-96z" fill="#9fd3ff"/></g></g><path d="M24 42S3 29 3 14.5C3 7.6 8.4 3 14.2 3c4 0 7.600 2.100 9.800 5.600C26.200 5.100 29.800 3 33.800 3 39.600 3 45 7.600 45 14.500 45 29 24 42 24 42z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>C’est un coup de cœur, pas une voiture de plus</span>
+      </button>
+    </fieldset>
+
+    <fieldset class="etape" data-nom="Vos critères" hidden>
+      <legend>Vos critères</legend>
+      <p class="aide">Tout est facultatif. Ouvrez seulement ce qui compte pour vous, on verra le reste au téléphone.</p>
+
+      <details class="groupe"><summary>La version et la carrosserie</summary><div class="groupe-corps">
+        <div class="deux">
+          <label class="champ">Version ou finition<input name="Version"></label>
+          <label class="champ">Années<input name="Années" placeholder="Par exemple 1995 à 2005"></label>
+        </div>
+        <div class="q"><p class="q-titre" id="q15">Souplesse du budget</p>
+          <div class="choix" role="group" aria-labelledby="q15" data-champ="Souplesse du budget">
+            <button type="button">Strict</button><button type="button">Environ 10&nbsp;% de plus</button><button type="button">Souple pour le bon exemplaire</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q5">Carrosserie <em>plusieurs choix possibles</em></p>
+          <div class="choix" role="group" aria-labelledby="q5" data-multi data-champ="Carrosserie">
+            <button type="button">Coupé</button><button type="button">Cabriolet</button><button type="button">Berline</button><button type="button">Break</button><button type="button">SUV</button><button type="button">Monospace</button><button type="button">Utilitaire</button><button type="button">Peu importe</button>
+          </div></div>
+      </div></details>
+
+      <details class="groupe"><summary>La mécanique</summary><div class="groupe-corps">
+        <div class="q"><p class="q-titre" id="q6">Motorisation <em>plusieurs choix possibles</em></p>
+          <div class="choix" role="group" aria-labelledby="q6" data-multi data-champ="Motorisation">
+            <button type="button">Essence</button><button type="button">Diesel</button><button type="button">Hybride</button><button type="button">Électrique</button><button type="button">Peu importe</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q7">Boîte de vitesses</p>
+          <div class="choix" role="group" aria-labelledby="q7" data-champ="Boîte">
+            <button type="button">Manuelle</button><button type="button">Automatique</button><button type="button">Peu importe</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q8">Transmission</p>
+          <div class="choix" role="group" aria-labelledby="q8" data-champ="Transmission">
+            <button type="button">Propulsion</button><button type="button">Traction</button><button type="button">Intégrale</button><button type="button">Peu importe</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q9">La puissance, pour vous</p>
+          <div class="choix" role="group" aria-labelledby="q9" data-champ="Puissance">
+            <button type="button">Secondaire</button><button type="button">Importante</button><button type="button">Essentielle</button>
+          </div></div>
+        <label class="champ">Kilométrage maximum
+          <select name="Kilométrage maximum"><option value="">Choisir…</option><option>20 000 km</option><option>50 000 km</option><option>80 000 km</option><option>120 000 km</option><option>150 000 km</option><option>200 000 km et plus</option><option>Peu importe</option></select></label>
+      </div></details>
+
+      <details class="groupe"><summary>Les couleurs et les options</summary><div class="groupe-corps">
+        <div class="deux">
+          <label class="champ">Couleurs souhaitées<input name="Couleurs souhaitées"></label>
+          <label class="champ">Couleurs à éviter<input name="Couleurs à éviter"></label>
+          <label class="champ">Intérieur souhaité<input name="Intérieur"></label>
+          <label class="champ">Options indispensables<input name="Options"></label>
+        </div>
+        <div class="q"><p class="q-titre" id="q10">Une configuration rare ?</p>
+          <div class="choix" role="group" aria-labelledby="q10" data-champ="Configuration rare">
+            <button type="button">Oui, c’est important</button><button type="button">Ce serait un plus</button><button type="button">Non</button>
+          </div></div>
+      </div></details>
+
+      <details class="groupe"><summary>L’état et l’historique</summary><div class="groupe-corps">
+        <div class="q"><p class="q-titre" id="q11">État attendu</p>
+          <div class="choix" role="group" aria-labelledby="q11" data-champ="État">
+            <button type="button">Irréprochable</button><button type="button">Très bon état</button><button type="button">Quelques défauts acceptés</button><button type="button">À restaurer</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q12">Historique exigé <em>plusieurs choix possibles</em></p>
+          <div class="choix" role="group" aria-labelledby="q12" data-multi data-champ="Historique">
+            <button type="button">Carnet complet</button><button type="button">Factures conservées</button><button type="button">Première main</button><button type="button">Origine France</button><button type="button">Numéros d’origine</button><button type="button">Contrôle technique vierge</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q13">Une voiture importée ?</p>
+          <div class="choix" role="group" aria-labelledby="q13" data-champ="Import">
+            <button type="button">Oui</button><button type="button">Non</button><button type="button">Selon le prix</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q14">Déjà accidentée mais bien réparée ?</p>
+          <div class="choix" role="group" aria-labelledby="q14" data-champ="Accidentée réparée">
+            <button type="button">Non</button><button type="button">Oui, si la réparation est irréprochable</button>
+          </div></div>
+      </div></details>
+
+      <details class="groupe"><summary>Votre projet</summary><div class="groupe-corps">
+        <div class="q"><p class="q-titre" id="q2">Usage principal</p>
+          <div class="choix" role="group" aria-labelledby="q2" data-champ="Usage">
+            <button type="button">Plaisir et week-ends</button><button type="button">Tous les jours</button><button type="button">Collection ou placement</button><button type="button">Famille</button><button type="button">Professionnel</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q3">Vous roulerez</p>
+          <div class="choix" role="group" aria-labelledby="q3" data-champ="Fréquence">
+            <button type="button">De temps en temps</button><button type="button">Chaque semaine</button><button type="button">Tous les jours</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q4">Personnes à bord, en général</p>
+          <div class="choix" role="group" aria-labelledby="q4" data-champ="Personnes à bord">
+            <button type="button">1 à 2</button><button type="button">3 à 4</button><button type="button">5 ou plus</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q16">Paiement de la voiture</p>
+          <div class="choix" role="group" aria-labelledby="q16" data-champ="Paiement">
+            <button type="button">Comptant</button><button type="button">Financement</button><button type="button">Je ne sais pas encore</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q17">Délai souhaité</p>
+          <div class="choix" role="group" aria-labelledby="q17" data-champ="Délai">
+            <button type="button">Dès que possible</button><button type="button">Sous 1 à 3 mois</button><button type="button">Pas pressé</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q18">Où chercher</p>
+          <div class="choix" role="group" aria-labelledby="q18" data-champ="Zone">
+            <button type="button">Toute la France</button><button type="button">Grand Est</button><button type="button">Autour de chez moi</button><button type="button">Europe</button>
+          </div></div>
+        <div class="deux">
+          <label class="champ">Distance acceptée pour aller la voir
+            <select name="Distance"><option value="">Choisir…</option><option>50 km</option><option>150 km</option><option>300 km</option><option>Toute la France</option></select></label>
+          <label class="champ">Une voiture à reprendre ?<input name="Reprise" placeholder="Modèle, année"></label>
+        </div>
+      </div></details>
+    </fieldset>
+
+    <fieldset class="etape" data-nom="Vous" hidden>
+      <legend>Vous</legend>
+      <label class="champ">Prénom<input name="Prénom" autocomplete="given-name" required></label>
+      <label class="champ">Téléphone<input name="Téléphone" type="tel" autocomplete="tel" aria-describedby="aide-tel"></label>
+      <p class="aide" id="aide-tel">Pour qu’Achille ou Tom vous rappelle au sujet de votre recherche. Rien d’autre. Si vous préférez, laissez seulement un e-mail.</p>
+      <label class="champ">E-mail<input name="E-mail" type="email" autocomplete="email"></label>
+      <details class="groupe"><summary>Ajouter une précision</summary><div class="groupe-corps">
+        <label class="champ">Nom<input name="Nom" autocomplete="family-name"></label>
+        <label class="champ">Formule envisagée
+          <select name="Formule" id="formule"><option>Je ne sais pas encore</option><option>Essentielle · 49&nbsp;€</option><option>Complète · 99&nbsp;€</option><option>Premium · 199&nbsp;€</option></select></label>
+        <div class="q"><p class="q-titre" id="q19">On vous contacte par</p>
+          <div class="choix" role="group" aria-labelledby="q19" data-champ="Contact par">
+            <button type="button">Téléphone</button><button type="button">SMS ou WhatsApp</button><button type="button">E-mail</button>
+          </div></div>
+        <div class="q"><p class="q-titre" id="q20">Plutôt le</p>
+          <div class="choix" role="group" aria-labelledby="q20" data-champ="Moment">
+            <button type="button">Matin</button><button type="button">Après-midi</button><button type="button">Fin de journée</button>
+          </div></div>
+        <label class="champ">Autre chose à nous dire ?<textarea name="Message" rows="3"></textarea></label>
+      </div></details>
+    </fieldset>
+
+    <div class="dossier" id="dossier" hidden tabindex="-1">
+      <h3 id="dossier-titre">C’est prêt. Envoyez.</h3>
+      <p>Un geste, et c’est parti. Achille ou Tom vous rappelle, on choisit la formule ensemble, et on se met à chercher.</p>
+      <pre id="dossier-texte"></pre>
+      <div class="actions">
+        <a class="bouton" id="envoyer-mail" href="#">Envoyer par e-mail</a>
+        <a class="bouton bouton-creux" id="envoyer-sms" href="#">Envoyer par SMS</a>
+        <button type="button" class="lien" id="copier">Copier</button>
+        <button type="button" class="lien" id="modifier">Modifier</button>
+        <button type="button" class="maintenir" id="effacer"><span>Maintenir pour tout effacer</span></button>
+      </div>
+    </div>
+
+    <p class="erreur" id="erreur" role="alert"></p>
+    <p class="donnees">Vos informations servent seulement à votre recherche. <a href="mentions.html#donnees">Vos données</a></p>
+    <div class="navigation-q">
+      <button type="button" class="lien" id="retour">Retour</button>
+      <button type="button" class="bouton bouton-barre" id="suivant"><span>Continuer</span></button>
+    </div>
+  </form>
+</section>
+
+<!-- 6. Les fondateurs -->
+<section class="fondateurs" aria-labelledby="titre-fondateurs">
+  <h2 id="titre-fondateurs">Deux Strasbourgeois. Un seul numéro.</h2>
+  <div class="duo">
+    <div class="personne"><span class="initiales" aria-hidden="true">TP</span><p><strong>Tom Prince</strong> Cofondateur</p></div>
+    <div class="personne"><span class="initiales" aria-hidden="true">AD</span><p><strong>Achille Didier</strong> Cofondateur</p></div>
+  </div>
+  <p class="promesse">Celui qui décroche est celui qui appelle les vendeurs pour vous. Pas de standard, pas de ticket : un prénom et un numéro.</p>
+</section>
+
+<!-- 7. Questions -->
+<section class="questions" id="questions" aria-labelledby="titre-questions">
+  <div class="questions-tete">
+    <h2 id="titre-questions">Vous hésitez encore ?</h2>
+    <div class="loupe" id="loupe">
+      <button type="button" id="loupe-b" aria-expanded="false" aria-controls="faq-q" aria-label="Chercher dans les questions"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.500" fill="none" stroke="currentColor" stroke-width="2.200"/><path d="M15.500 15.500L21 21" stroke="currentColor" stroke-width="2.200" stroke-linecap="square"/></svg></button>
+      <input id="faq-q" type="search" placeholder="prix, vendeur, achat…" aria-label="Chercher dans les questions" tabindex="-1">
+    </div>
+    <p class="faq-vide" id="faq-vide" hidden>Rien là-dessus. Appelez-nous : 07 49 87 59 51.</p>
+  </div>
+  <div class="faq">
+    <details><summary>Combien coûte une recherche ?</summary><p>Essentielle 49&nbsp;€, Complète 99&nbsp;€, Premium 199&nbsp;€. Vous payez 30&nbsp;% pour lancer la recherche ; les 70&nbsp;% restants seulement si vous achetez une voiture qu’on vous a présentée.</p></details>
+    <details><summary>Le prix de la voiture passe-t-il par vous ?</summary><p>Non. Vous payez la voiture directement au vendeur. Notre formule est le seul montant que vous nous versez.</p></details>
+    <details><summary>Suis-je obligé d’acheter ?</summary><p>Non. Si aucune voiture ne vous convient, vous ne payez pas le solde.</p></details>
+    <details><summary>Où cherchez-vous ?</summary><p>Partout en France, et en Europe si vous le souhaitez. Nous sommes basés à Strasbourg.</p></details>
+    <details><summary>Qui contacte les vendeurs ?</summary><p>Nous, dès la formule Complète. Avec Premium, on vous aide aussi à négocier et on vous accompagne jusqu’à la mise en relation.</p></details>
+    <details><summary>Quand puis-je vous joindre ?</summary><p>Du lundi au samedi, de 9 h 30 à 12 h et de 14 h à 19 h, au 07 49 87 59 51 ou par e-mail.</p></details>
+  </div>
+</section>
+
+<!-- 8. Contact -->
+<section class="contact" id="contact" aria-labelledby="titre-contact">
+  <h2 id="titre-contact">On vous rappelle ?</h2>
+  <form class="rappel-moi" id="rappel-moi" name="rappel" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="adresse-web" novalidate>
+    <input type="hidden" name="form-name" value="rappel">
+    <p class="piege" aria-hidden="true"><label>Ne pas remplir <input name="adresse-web" tabindex="-1" autocomplete="off"></label></p>
+    <label>Prénom<input name="prenom" autocomplete="given-name" required></label>
+    <label>Téléphone, seulement pour vous rappeler<input name="tel" type="tel" autocomplete="tel" required></label>
+    <button class="bouton" type="submit">Rappelez-moi</button>
+    <p class="erreur" id="rappel-erreur" role="alert"></p>
+    <p class="rappel-ok" id="rappel-ok" role="status" hidden></p>
+
+  </form>
+  <div class="contact-grille">
+    <a class="contact-gros" href="tel:+33749875951">07 49 87 59 51</a>
+    <div class="contact-infos">
+      <p><a href="mailto:achille.didier.672@gmail.com">achille.didier.672@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/signatureauto953/" rel="noopener">Instagram @signatureauto953</a></p>
+      <p>Strasbourg (67), recherche partout en France</p>
+    </div>
+    <div class="horaires">
+      <p id="ouvert" class="ouvert"></p>
+      <p>Du lundi au samedi<br>9 h 30-12 h et 14 h-19 h<br>Fermé le dimanche</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pied">
+  <img class="pied-logo" src="media/logo/logo-papier.svg" alt="Signature Auto" width="579" height="124" loading="lazy">
+  <div class="pied-bas">
+    <p>© 2026 Signature Auto · Tom Prince et Achille Didier · Strasbourg</p>
+    <p>Images : rendus 3D, pas une voiture à vendre. Modèle « 2023 Porsche 911 GT3 RS (992) » par DisneyCars, <a href="https://sketchfab.com/3d-models/2023-porsche-911-gt3-rs-992-bbb0f6181a52416bb776713cfd4987dd" rel="noopener">Sketchfab</a>, licence <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, modifié. Signature Auto n’est pas lié à Porsche.</p>
+    <p><a href="mentions.html">Mentions légales</a> · <a href="conditions.html">Conditions de vente</a> · Site : BRRN Booking</p>
+  </div>
+</footer>
+
+<div class="appel-fixe"><a href="tel:+33749875951">Appeler</a><a href="#recherche">Trouver ma voiture</a></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
