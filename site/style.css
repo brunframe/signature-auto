@@ -533,3 +533,113 @@ h2 { font-size: clamp(32px, 3.6vw, 54px); max-width: 18em; }
   .ouverture-texte { position: relative; z-index: 2; margin-top: -132px; }
   .ouverture h1 { font-size: clamp(30px, 8.4vw, 44px); }
 }
+
+/* téléphone : l'ouverture en images verticales (rendus 3D au format de l'écran, nets) */
+.ouverture-portrait { display: none; }
+@media (max-width: 860px) {
+  .ouverture-image, .ouverture-film { display: none !important; }
+  .ouverture-portrait { display: block; position: relative; height: 74svh; min-height: 460px; overflow: hidden; background: #000; }
+  .ouverture-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity 1.2s var(--lent), transform 6s linear; filter: none; }
+  .ouverture-portrait img.actif { opacity: 1; transform: scale(1); }
+  .ouverture-portrait::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(11,11,12,1) 0%, rgba(11,11,12,.6) 18%, rgba(11,11,12,0) 42%); }
+  .ouverture::after, .ouverture::before { display: none; }
+  .ouverture-texte { margin-top: -150px; }
+}
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) {
+  .ouverture-portrait img { transition: none; transform: none; }
+}
+
+/* titres en gras (Andy, 20/12) */
+h1, h2, .etape legend, .dossier h3, .bande figcaption { font-weight: 700; letter-spacing: -0.03em; }
+h3 { font-weight: 700; }
+
+/* tarifs (d'après la méthode « page de tarifs qui convertit » : formule mise en avant, coches, comparatif, garanties) */
+.formules-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; }
+.formules .bascule-ligne { margin-top: 0; }
+.formules .tag { font-style: normal; font-size: 12px; font-weight: 600; background: var(--orange); color: var(--sur-accent); padding: 3px 7px; margin-left: 4px; }
+.formules-grille { align-items: stretch; margin-top: 36px !important; }
+.formule { position: relative; gap: 14px; }
+.formule .pour { color: var(--encre-2); font-size: 15px; margin-top: -8px; }
+.formule .bouton { margin-top: 6px; width: 100%; }
+.formule .partage { color: var(--encre-2); font-size: 14px; }
+.formule-mise { box-shadow: inset 0 0 0 2px var(--orange); transform: translateY(-10px); }
+.pastille { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--orange); color: var(--sur-accent); font: 600 13px/1 var(--texte); padding: 7px 12px; white-space: nowrap; }
+.coches { list-style: none; padding: 0 !important; margin: 4px 0 0; display: grid; gap: 10px; }
+.coches li { position: relative; padding-left: 26px; font-size: 15px; }
+.coches li::before { content: ""; position: absolute; left: 2px; top: .38em; width: 11px; height: 6px; border-left: 2px solid var(--orange); border-bottom: 2px solid var(--orange); transform: rotate(-45deg); }
+.compare { margin-top: 28px; }
+.rassure { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 32px; font-size: 15px; color: var(--encre-2); }
+.rassure li { position: relative; padding-left: 22px; }
+.rassure li::before { content: ""; position: absolute; left: 0; top: .42em; width: 10px; height: 6px; border-left: 2px solid var(--vert); border-bottom: 2px solid var(--vert); transform: rotate(-45deg); }
+.formules-pied { text-align: center; }
+@media (max-width: 860px) {
+  .formule-mise { transform: none; margin-top: 14px; }
+  .rassure { justify-content: flex-start; flex-direction: column; }
+  .formules-pied { text-align: left; }
+}
+
+/* tarifs, version finale de la vidéo : un panneau clair, cartes blanches, la formule du milieu en bleu */
+.formules { --p-fond: #f4f6fa; --p-carte: #ffffff; --p-encre: #0b1f3d; --p-encre-2: #5b6b82; --p-trait: #e2e7ef; --p-bleu: #1d5fd6; }
+.formules > * { position: relative; }
+.formules::before { content: ""; position: absolute; inset: calc(var(--ecart) - 48px) calc(var(--marge) - 24px) -24px; background: var(--p-fond); border-radius: 22px; }
+.formules { position: relative; padding-bottom: 72px; color: var(--p-encre); }
+.formules h2, .formules h3, .formules .prix { color: var(--p-encre); }
+.formules .formules-tete { padding-top: 8px; }
+.formules .bascule-ligne span { color: var(--p-encre-2); }
+.formules .bascule[aria-checked="true"] ~ #b-auj, .formules .bascule-ligne:has(.bascule[aria-checked="false"]) #b-tout { color: var(--p-encre); }
+.formules .bascule { background: var(--p-trait); }
+.formules .bascule[aria-checked="true"] { background: var(--p-bleu); }
+.formules .tag { background: #dff5e7; color: #17733f; border-radius: 6px; }
+.formules .formule { background: var(--p-carte); color: var(--p-encre); border-radius: 16px; box-shadow: 0 1px 0 var(--p-trait), 0 0 0 1px var(--p-trait); }
+.formules .formule .pour, .formules .formule .partage { color: var(--p-encre-2); }
+.formules .formule-mise { box-shadow: 0 0 0 2px var(--p-bleu), 0 18px 40px -24px rgba(29,95,214,.55); }
+.formules .pastille { background: var(--p-bleu); color: #fff; border-radius: 999px; }
+.formules .bouton { border-radius: 10px; background: #eef1f6; color: var(--p-encre); }
+.formules .bouton:hover { background: var(--p-encre); color: #fff; }
+.formules .formule-mise .bouton { background: var(--p-bleu); color: #fff; }
+.formules .formule-mise .bouton:hover { background: var(--p-encre); }
+.formules .coches li::before { border-color: var(--p-bleu); }
+.formules .compare, .formules .compare caption { background: var(--p-carte); color: var(--p-encre); }
+.formules .compare { border-radius: 16px; overflow: hidden; box-shadow: 0 0 0 1px var(--p-trait); }
+.formules .compare tbody tr { border-top-color: var(--p-trait); }
+.formules .compare tbody th, .formules .compare thead th { color: var(--p-encre-2); }
+.formules .compare td.oui { color: var(--p-encre); }
+.formules .compare td.oui::before { border-color: #17733f; }
+.formules .compare td.non { color: #9aa6b8; }
+.formules .rassure { color: var(--p-encre-2); }
+.formules .rassure li::before { border-color: #17733f; }
+.formules .formules-pied, .formules .formules-pied a { color: var(--p-encre-2); }
+@media (max-width: 860px) {
+  .formules::before { inset: calc(var(--ecart) - 32px) 8px -16px; border-radius: 18px; }
+  .formules .compare tbody th { color: var(--p-encre); }
+}
+
+/* ============ dix micro-interactions (d'après Matteo Courquin, versions « après ») ============ */
+/* 1. une pulsation pour confirmer */
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(159,211,255,.7); } 100% { box-shadow: 0 0 0 14px rgba(159,211,255,0); } }
+.pulse { animation: pulse .6s ease-out; }
+/* 2. agrandir au lieu de remplacer : les réponses s'ouvrent en grandissant */
+:root { interpolate-size: allow-keywords; }
+.faq details::details-content, .groupe::details-content { block-size: 0; overflow: hidden; transition: block-size .45s var(--lent), content-visibility .45s allow-discrete; }
+.faq details[open]::details-content, .groupe[open]::details-content { block-size: auto; }
+/* 3. changer d'icône avec un flou */
+.menu-b { transition: filter .14s, opacity .14s; }
+.menu-b.flou { filter: blur(4px); opacity: .4; }
+.faq summary::after, .groupe summary::after { transition: transform .5s var(--lent), filter .3s; }
+details[open] > summary::after { filter: blur(0); }
+/* 4. un effet élastique au bout */
+.onglet-trait { transition-timing-function: cubic-bezier(.34, 1.56, .64, 1) !important; }
+.bascule-pouce { transition: transform .55s cubic-bezier(.34, 1.7, .5, 1), width .22s ease-out; }
+/* 5. révéler avec un masque */
+.masque { clip-path: inset(100% 0 0 0); transition: clip-path 1.1s var(--lent); }
+.masque.ouvert-m { clip-path: inset(0 0 0 0); }
+/* 6. un seul point focal : survoler une formule met les autres en retrait */
+@media (hover: hover) { .formules-grille:hover .formule:not(:hover) { opacity: .55; } .formule { transition: opacity .35s, transform .45s var(--lent); } }
+/* 7. fréquent = moins d'animation : les choix du formulaire réagissent tout de suite */
+.choix button { transition: none; }
+.choix button:active { transform: none; }
+/* 8. loi de Fitts : des cibles plus grandes */
+.choix button { min-height: 48px; padding: 0 18px; }
+.bouton { min-height: 56px; }
+/* (9. loi de Hick : menu du téléphone réduit à trois choix ; 10. seuil de Doherty : la demande s'affiche en moins de 400 ms) */
+@media (prefers-reduced-motion: reduce) { .masque { clip-path: none; } .pulse { animation: none; } }

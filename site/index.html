@@ -13,9 +13,9 @@
 <link rel="icon" href="media/logo/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="media/hall/film-debut.webp">
-<link rel="stylesheet" href="style.css?v=202612200001">
+<link rel="stylesheet" href="style.css?v=202612200021">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"Signature Auto","description":"Recherche de voiture sur mesure : tri des annonces, vérification de l’historique, négociation","address":{"@type":"PostalAddress","addressLocality":"Strasbourg","postalCode":"67000","addressCountry":"FR"},"telephone":"+33749875951","email":"achille.didier.672@gmail.com","areaServed":"FR","openingHours":"Mo-Sa 09:30-12:00, Mo-Sa 14:00-19:00","founder":[{"@type":"Person","name":"Tom Prince"},{"@type":"Person","name":"Achille Didier"}],"sameAs":["https://www.instagram.com/signatureauto953/"]}
 </script>
@@ -35,7 +35,7 @@
   <a class="tel" href="tel:+33749875951"><span>Appeler</span> 07 49 87 59 51</a>
   <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="menu-p">Menu</button>
   <div class="menu-p" id="menu-p" hidden>
-    <a href="#methode">La méthode</a><a href="#dossier-type">Le dossier</a><a href="#formules">Les prix</a><a href="#recherche">Ma demande</a><a href="#questions">Questions</a><a href="#contact">Contact</a><a class="menu-tel" href="tel:+33749875951">Appeler 07 49 87 59 51</a>
+    <a href="#formules">Les prix</a><a href="#recherche">Ma demande</a><a href="#questions">Questions</a><a class="menu-tel" href="tel:+33749875951">Appeler 07 49 87 59 51</a>
   </div>
 </header>
 
@@ -49,6 +49,12 @@
   </picture>
   <video class="ouverture-film" id="film-approche" muted playsinline preload="none" poster="media/hall/film-debut.webp" aria-hidden="true" data-src="media/hall/film-approche" width="1600" height="900"></video>
   <video class="ouverture-film" id="film-tour" muted loop playsinline preload="none" poster="media/hall/film-pose.webp" aria-hidden="true" data-src="media/hall/film-tour" width="1600" height="900" hidden></video>
+  <div class="ouverture-portrait" id="portrait" aria-hidden="true">
+    <img class="actif" src="media/hall/v-mobile.webp" alt="" width="1200" height="1600">
+    <img src="media/hall/v-headlight.webp" alt="" width="1200" height="1600" loading="lazy">
+    <img src="media/hall/v-wheel.webp" alt="" width="1200" height="1600" loading="lazy">
+    <img src="media/hall/v-low.webp" alt="" width="1200" height="1600" loading="lazy">
+  </div>
   <div class="ouverture-texte">
     <h1 id="titre">Votre prochaine voiture d’occasion, <span>vérifiée avant vous.</span></h1>
     <p class="chapo">On la trouve, on la vérifie, vous signez. Dès 49&nbsp;€.</p>
@@ -118,32 +124,55 @@
 <!-- 4. Les prix -->
 <section class="formules" id="formules" aria-labelledby="titre-formules">
   <div class="formules-tete">
-    <h2 id="titre-formules">Trois formules, un prix fixe</h2>
-    <p>30&nbsp;% à la commande. Le reste seulement si vous achetez.</p>
+    <h2 id="titre-formules">Des tarifs simples et transparents</h2>
+    <div class="bascule-ligne">
+      <span id="b-tout">Prix total</span>
+      <button class="bascule" id="bascule" type="button" role="switch" aria-checked="false" aria-label="Afficher ce que je paie à la commande"><span class="bascule-pouce"></span></button>
+      <span id="b-auj">À la commande <em class="tag">30&nbsp;%</em></span>
+    </div>
   </div>
   <div class="formules-grille">
     <article class="formule">
       <h3>Essentielle</h3>
+      <p class="pour">Vous savez ce que vous voulez.</p>
       <p class="prix" data-tout="49&nbsp;€" data-auj="14,70&nbsp;€">49&nbsp;€</p>
-      <p class="partage" data-tout="14,70&nbsp;€ aujourd’hui, 34,30&nbsp;€ si vous achetez." data-auj="aujourd’hui. Puis 34,30&nbsp;€ si vous achetez, soit 49&nbsp;€ en tout.">14,70&nbsp;€ aujourd’hui, 34,30&nbsp;€ si vous achetez.</p>
-      <ul><li>Recherche selon vos critères</li><li>Un dossier de contrôle par voiture</li><li>3 à 5 annonces sélectionnées</li><li>Comparaison des véhicules</li></ul>
-      <a class="bouton bouton-creux" href="#recherche" data-formule="Essentielle · 49&nbsp;€">Je prends Essentielle</a>
+      <p class="partage" data-tout="dont 14,70&nbsp;€ à la commande" data-auj="à la commande, puis 34,30&nbsp;€ si vous achetez">dont 14,70&nbsp;€ à la commande</p>
+      <a class="bouton bouton-creux" href="#recherche" data-formule="Essentielle · 49&nbsp;€">Commencer</a>
+      <ul class="coches"><li>Recherche selon vos critères</li><li>3 à 5 annonces sélectionnées</li><li>Un dossier de contrôle par voiture</li><li>Comparaison des voitures</li></ul>
     </article>
     <article class="formule formule-mise">
+      <span class="pastille">Recommandée</span>
       <h3>Complète</h3>
+      <p class="pour">On parle aux vendeurs pour vous.</p>
       <p class="prix" data-tout="99&nbsp;€" data-auj="29,70&nbsp;€">99&nbsp;€</p>
-      <p class="partage" data-tout="29,70&nbsp;€ aujourd’hui, 69,30&nbsp;€ si vous achetez." data-auj="aujourd’hui. Puis 69,30&nbsp;€ si vous achetez, soit 99&nbsp;€ en tout.">29,70&nbsp;€ aujourd’hui, 69,30&nbsp;€ si vous achetez.</p>
-      <ul><li>Recherche approfondie</li><li>Un dossier de contrôle par voiture</li><li>Jusqu’à 10 annonces sélectionnées</li><li>Contact avec les vendeurs</li><li>Comparatif détaillé</li></ul>
-      <a class="bouton" href="#recherche" data-formule="Complète · 99&nbsp;€">Je prends Complète</a>
+      <p class="partage" data-tout="dont 29,70&nbsp;€ à la commande" data-auj="à la commande, puis 69,30&nbsp;€ si vous achetez">dont 29,70&nbsp;€ à la commande</p>
+      <a class="bouton" href="#recherche" data-formule="Complète · 99&nbsp;€">Lancer ma recherche</a>
+      <ul class="coches"><li>Recherche approfondie</li><li>Jusqu’à 10 annonces sélectionnées</li><li>Un dossier de contrôle par voiture</li><li>Contact avec les vendeurs</li><li>Comparatif détaillé</li></ul>
     </article>
     <article class="formule">
       <h3>Premium</h3>
+      <p class="pour">On vous suit jusqu’à la vente.</p>
       <p class="prix" data-tout="199&nbsp;€" data-auj="59,70&nbsp;€">199&nbsp;€</p>
-      <p class="partage" data-tout="59,70&nbsp;€ aujourd’hui, 139,30&nbsp;€ si vous achetez." data-auj="aujourd’hui. Puis 139,30&nbsp;€ si vous achetez, soit 199&nbsp;€ en tout.">59,70&nbsp;€ aujourd’hui, 139,30&nbsp;€ si vous achetez.</p>
-      <ul><li>Recherche personnalisée approfondie</li><li>Un dossier de contrôle par voiture</li><li>Présélection des meilleurs véhicules</li><li>Aide à la négociation</li><li>Accompagnement jusqu’à la mise en relation</li></ul>
-      <a class="bouton bouton-creux" href="#recherche" data-formule="Premium · 199&nbsp;€">Je prends Premium</a>
+      <p class="partage" data-tout="dont 59,70&nbsp;€ à la commande" data-auj="à la commande, puis 139,30&nbsp;€ si vous achetez">dont 59,70&nbsp;€ à la commande</p>
+      <a class="bouton bouton-creux" href="#recherche" data-formule="Premium · 199&nbsp;€">Être accompagné</a>
+      <ul class="coches"><li>Présélection des meilleures voitures</li><li>Un dossier de contrôle par voiture</li><li>Contact avec les vendeurs</li><li>Aide à la négociation</li><li>Accompagnement jusqu’à la mise en relation</li></ul>
     </article>
   </div>
+  <table class="compare">
+    <caption>Comparer les formules</caption>
+    <thead><tr><td></td><th scope="col">Essentielle</th><th scope="col">Complète</th><th scope="col">Premium</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Annonces sélectionnées</th><td>3 à 5</td><td>Jusqu’à 10</td><td>Les meilleures</td></tr>
+      <tr><th scope="row">Dossier de contrôle</th><td class="oui">Oui</td><td class="oui">Oui</td><td class="oui">Oui</td></tr>
+      <tr><th scope="row">Contact avec les vendeurs</th><td class="non">Non</td><td class="oui">Oui</td><td class="oui">Oui</td></tr>
+      <tr><th scope="row">Aide à la négociation</th><td class="non">Non</td><td class="non">Non</td><td class="oui">Oui</td></tr>
+    </tbody>
+  </table>
+  <ul class="rassure">
+    <li>Le reste seulement si vous achetez</li>
+    <li>Sans obligation d’achat</li>
+    <li>Prix fixe, sans commission</li>
+  </ul>
   <p class="formules-pied">Le prix de la voiture se paie au vendeur. <a href="conditions.html">Conditions de vente</a></p>
 </section>
 
@@ -395,6 +424,6 @@
 
 <div class="appel-fixe"><a href="tel:+33749875951">Appeler</a><a href="#recherche">Trouver ma voiture</a></div>
 
-<script src="app.js?v=202612200001" defer></script>
+<script src="app.js?v=202612200021" defer></script>
 </body>
 </html>

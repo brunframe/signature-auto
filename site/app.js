@@ -10,8 +10,14 @@
   // l'ouverture : une seule prise en deux fichiers. L'approche se joue une fois ; sa dernière image est la première du tour,
   // qui prend le relais sans coupure et tourne en boucle. Hors de l'écran, tout se met en pause.
   const fa = document.getElementById("film-approche"), ft = document.getElementById("film-tour");
-  if (!calme) {
-    const suf = mobile() ? "-m.mp4" : ".mp4";
+  // téléphone : quatre images verticales nettes qui s'enchaînent, pas de vidéo recadrée
+  const portrait = document.getElementById("portrait");
+  if (mobile() && portrait && !calme) {
+    const vues = [...portrait.querySelectorAll("img")]; let k = 0;
+    setInterval(() => { if (document.hidden) return; vues[k].classList.remove("actif"); k = (k + 1) % vues.length; vues[k].classList.add("actif"); }, 3800);
+  }
+  if (!calme && !mobile()) {
+    const suf = ".mp4";
     fa.src = fa.dataset.src + suf; ft.src = ft.dataset.src + suf; ft.preload = "auto";
     let enTour = false;
     const relais = () => { if (enTour) return; enTour = true; ft.currentTime = 0; ft.hidden = false; ft.play().catch(() => {}); requestAnimationFrame(() => requestAnimationFrame(() => { fa.hidden = true; })); };
@@ -94,7 +100,7 @@
       dossier.hidden = false; dossier.focus();
     };
     if (calme) return montrer();
-    suivant.classList.add("barre-en-cours"); setTimeout(montrer, 1350);
+    suivant.classList.add("barre-en-cours"); setTimeout(montrer, 360);
   });
   retour.addEventListener("click", () => n > 0 && voir(n - 1));
   const rouvrir = () => { dossier.hidden = true; form.querySelector(".navigation-q").hidden = false; onglets.hidden = false; voir(0); };
@@ -159,7 +165,7 @@
     const auj = bas.getAttribute("aria-checked") !== "true"; bas.classList.add("glisse"); bas.setAttribute("aria-checked", auj);
     setTimeout(() => bas.classList.remove("glisse"), 230);
     prixP.forEach(p => p.classList.add("change"));
-    setTimeout(() => { const k = auj ? "auj" : "tout"; prixP.forEach(p => { p.textContent = p.dataset[k]; p.classList.remove("change"); }); partP.forEach(p => p.textContent = p.dataset[k]); }, calme ? 0 : 240);
+    setTimeout(() => { const k = auj ? "auj" : "tout"; prixP.forEach(p => { p.innerHTML = p.dataset[k]; p.classList.remove("change"); }); partP.forEach(p => p.innerHTML = p.dataset[k]); }, calme ? 0 : 240);
   });
 
   // 3. les boutons magnétiques (souris seulement)
@@ -186,7 +192,7 @@
   const mb = document.getElementById("menu-b"), mp = document.getElementById("menu-p");
   let fermeT;
   const menu = ouvrir => {
-    clearTimeout(fermeT); mb.setAttribute("aria-expanded", ouvrir); mb.textContent = ouvrir ? "Fermer" : "Menu";
+    clearTimeout(fermeT); mb.setAttribute("aria-expanded", ouvrir); mb.classList.add("flou"); setTimeout(() => { mb.textContent = ouvrir ? "Fermer" : "Menu"; mb.classList.remove("flou"); }, calme ? 0 : 140);
     if (ouvrir) { mp.hidden = false; mp.style.setProperty("--ox", `${mp.offsetWidth - mb.offsetWidth / 2}px`); requestAnimationFrame(() => requestAnimationFrame(() => mp.classList.add("deplie"))); }
     else { mp.classList.remove("deplie"); fermeT = setTimeout(() => { mp.hidden = true; }, calme ? 0 : 260); }
   };
@@ -217,6 +223,19 @@
   const io2 = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target)); majBarreBas(); });
   barreBas.classList.add("cache"); zones.forEach(z => io2.observe(z));
   addEventListener("scroll", () => { const y = scrollY; if (Math.abs(y - dernierY) < 12) return; descend = y > dernierY; dernierY = y; majBarreBas(); }, { passive: true });
+
+  // 1. une pulsation pour confirmer : un choix fait, un envoi réussi
+  const pulse = el => { el.classList.remove("pulse"); void el.offsetWidth; el.classList.add("pulse"); };
+  document.querySelectorAll(".choix button").forEach(b => b.addEventListener("click", () => b.getAttribute("aria-pressed") === "true" && pulse(b)));
+  new MutationObserver(() => { const ok = document.getElementById("rappel-ok"); if (!ok.hidden) pulse(ok); }).observe(document.getElementById("rappel-ok"), { attributes: true, attributeFilter: ["hidden"] });
+  new MutationObserver(() => { if (!dossier.hidden) pulse(dossier.querySelector("h3")); }).observe(dossier, { attributes: true, attributeFilter: ["hidden"] });
+
+  // 5. révéler avec un masque : les grandes images s'ouvrent de bas en haut
+  if (!calme) {
+    const masques = document.querySelectorAll(".bande img, .fiche-photo");
+    masques.forEach(m => m.classList.add("masque"));
+    const io3 = new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("ouvert-m"); o.unobserve(e.target); } }), { threshold: 0.25 }); masques.forEach(m => io3.observe(m));
+  }
 
   // ouvert maintenant ? (heure de Strasbourg)
   const o = document.getElementById("ouvert");
