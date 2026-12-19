@@ -1,4 +1,4 @@
-/* Signature Auto · fond bleu profond, panneaux bleu nuit, accent bleu ciel (palette choisie par Andy le 19/12) ; le noir ne reste que sous la vidéo du hall. Titres en Big Shoulders, capitales serrées ; texte en Instrument Sans. */
+/* Signature Auto · fond bleu profond, panneaux bleu nuit, accent bleu ciel (palette choisie par Andy le 19/12) ; le noir ne reste que sous la vidéo du hall. Une seule famille : Instrument Sans. */
 :root {
   --papier: #143a6b;      /* le fond : bleu profond (Andy, 19/12 : palette chocolat et bleu ciel, fond bleu foncé au lieu du crème) */
   --papier-2: #0b2145;    /* les panneaux : bleu nuit (Andy : « pas très fan du chocolat, un bleu plus foncé ») */
@@ -17,7 +17,7 @@
   --marge: clamp(20px, 4.5vw, 64px);
   --ecart: clamp(110px, 14vw, 210px);
   --lent: cubic-bezier(0.22, 1, 0.36, 1);
-  --titre: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --titre: "Instrument Sans", system-ui, sans-serif;   /* une seule famille depuis la version sobre */
   --texte: "Instrument Sans", system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -501,3 +501,16 @@ h2 { font-size: clamp(32px, 3.6vw, 54px); max-width: 18em; }
 .personne { min-height: 0; justify-content: flex-start; }
 .personne p { text-align: left; }
 .personne .initiales { display: none; }
+
+/* bandeau des prix : trois colonnes nettes, une ligne d'explication en dessous */
+.bandeau-prix { display: grid; grid-template-columns: repeat(3, auto) 1fr; align-items: end; gap: 14px clamp(28px, 4vw, 64px); padding: 28px var(--marge); }
+.bandeau-prix .bp { display: grid; gap: 4px; }
+.bandeau-prix small { font-size: 14px; color: var(--encre-2); }
+.bandeau-prix b { font: 500 clamp(26px, 2.4vw, 34px)/1 var(--texte); letter-spacing: -0.02em; color: var(--encre); margin: 0; }
+.bandeau-prix em { font-style: normal; font-weight: 400; font-size: 15px; color: var(--encre-2); justify-self: end; text-align: right; }
+@media (max-width: 860px) {
+  .bandeau-prix { grid-template-columns: repeat(3, 1fr); padding: 22px var(--marge); gap: 12px 16px; }
+  .bandeau-prix b { font-size: 24px; }
+  .bandeau-prix small { font-size: 13px; }
+  .bandeau-prix em { grid-column: 1 / -1; justify-self: start; text-align: left; font-size: 14px; }
+}
