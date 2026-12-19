@@ -460,3 +460,44 @@ h3 { font: 600 20px/1.2 var(--texte); }
   .fiche.attend dd, .fiche.attend dt { color: inherit; background: none; }
   .fiche.attend .tampon { opacity: 1; transform: rotate(-9deg); }
 }
+
+/* ============ refonte sobre (19/12, Andy : « trop IA, pas sérieux ») ============
+   Une seule famille de lettres, en casse normale ; des aplats discrets ; la 3D traitée comme une photo. */
+h1, h2 { font-family: var(--texte); font-weight: 500; text-transform: none; letter-spacing: -0.025em; line-height: 1.08; }
+h2 { font-size: clamp(32px, 3.6vw, 54px); max-width: 18em; }
+.ouverture h1 { font-size: clamp(38px, 4.6vw, 72px); max-width: 13em; }
+.ouverture h1 span { display: inline; color: var(--orange-fonce); }
+.recherche-tete h2, .questions h2 { font-size: clamp(30px, 3vw, 46px); }
+.garantie h2 { font-size: clamp(30px, 3.4vw, 50px); }
+.prix { font-family: var(--texte); font-weight: 500; letter-spacing: -0.03em; font-size: clamp(56px, 5vw, 80px); }
+.constat strong { font-family: var(--texte); font-weight: 500; letter-spacing: -0.02em; text-transform: none; font-size: clamp(40px, 4vw, 60px); color: var(--encre); }
+.contact-gros { font-family: var(--texte); font-weight: 500; letter-spacing: -0.02em; font-size: clamp(36px, 4vw, 64px); color: var(--encre); }
+.etape legend, .dossier h3 { font-family: var(--texte); font-weight: 500; text-transform: none; letter-spacing: -0.02em; font-size: clamp(26px, 2.4vw, 36px); }
+.bande figcaption { font-family: var(--texte); font-weight: 500; text-transform: none; letter-spacing: -0.02em; font-size: clamp(24px, 2.6vw, 40px); line-height: 1.15; }
+.bandeau-prix b { font-family: var(--texte); font-weight: 600; letter-spacing: -0.02em; }
+.ensuite li::before { font-family: var(--texte); font-weight: 600; font-size: 18px; }
+
+/* la 3D lue comme une photo : couleurs adoucies, léger grain */
+.ouverture-film, .ouverture-image img, .bande img, .fiche-photo { filter: saturate(.78) contrast(.94) brightness(.97); }
+.ouverture::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+
+/* les étapes : numérotées, sans aplat clair */
+.etapes { counter-reset: e; }
+.etapes li { counter-increment: e; justify-content: flex-start; min-height: 0; }
+.etapes li::before { content: counter(e); font: 500 15px/1 var(--texte); color: var(--orange-fonce); margin-bottom: 18px; }
+.etapes li:last-child { background: var(--papier-2); color: var(--encre); }
+.etapes li:last-child p { color: var(--encre-2); opacity: 1; }
+
+/* moins de grands blocs bleu ciel : l'accent ne sert qu'aux boutons */
+.garantie { background: var(--papier-2); color: var(--encre); }
+.garantie p { color: var(--encre-2); }
+.garantie .bouton { background: var(--orange); color: var(--sur-accent); }
+.formule-mise { background: var(--papier-2); color: var(--encre); box-shadow: inset 0 0 0 2px var(--orange); }
+.formule-mise .partage { color: var(--orange-fonce); opacity: 1; }
+.formule-mise .bouton { background: var(--orange); color: var(--sur-accent); }
+
+/* les fondateurs : des noms, pas des initiales géantes */
+.personne { min-height: 0; justify-content: flex-start; }
+.personne p { text-align: left; }
+.personne .initiales { display: none; }

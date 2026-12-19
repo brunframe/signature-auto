@@ -204,17 +204,8 @@
     if (o) lq.focus({ preventScroll: true }); else { lq.value = ""; filtrer(); } });
   lq.addEventListener("input", filtrer);
 
-  // 9. la bulle qui suit la souris et penche selon sa vitesse (sur la grande image)
-  const bande = document.querySelector(".bande"), bulle = document.getElementById("bulle");
-  bande.addEventListener("click", () => document.getElementById("dossier-type").scrollIntoView({ behavior: calme ? "auto" : "smooth" }));
-  if (!calme && matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    let cx = 0, cy = 0, x = 0, y = 0, angle = 0, tourne = false;
-    const pas = () => { const vx = cx - x; x += vx * .16; y += (cy - y) * .16; angle += (Math.max(-10, Math.min(10, vx * .3)) - angle) * .14;
-      bulle.style.transform = `translate(${x + 18}px, ${y + 18}px) rotate(${angle}deg)`; if (tourne || Math.abs(vx) > .1 || Math.abs(angle) > .1) requestAnimationFrame(pas); };
-    bande.addEventListener("pointermove", e => { const r = bande.getBoundingClientRect(); cx = e.clientX - r.left; cy = e.clientY - r.top; });
-    bande.addEventListener("pointerenter", e => { const r = bande.getBoundingClientRect(); x = cx = e.clientX - r.left; y = cy = e.clientY - r.top; tourne = true; bande.classList.add("survol"); requestAnimationFrame(pas); });
-    bande.addEventListener("pointerleave", () => { tourne = false; bande.classList.remove("survol"); });
-  }
+  // la grande image mène au dossier
+  document.querySelector(".bande").addEventListener("click", () => document.getElementById("dossier-type").scrollIntoView({ behavior: calme ? "auto" : "smooth" }));
 
   // barre d'action du téléphone : cachée sur l'ouverture, les prix, la demande et le contact (ils ont leurs boutons)
   const barreBas = document.querySelector(".appel-fixe");
