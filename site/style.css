@@ -523,3 +523,13 @@ h2 { font-size: clamp(32px, 3.6vw, 54px); max-width: 18em; }
   .etapes h3 { font-size: 18px; }
   .etapes p { font-size: 14px; }
 }
+
+/* téléphone : la 3D en grand, le titre posé sur son bas */
+@media (max-width: 860px) {
+  .ouverture-image { height: 64svh; min-height: 420px; }
+  .ouverture-film { height: max(64svh, 420px); object-position: 58% 50%; }
+  .ouverture-image img { object-position: 58% 50%; }
+  .ouverture::after { display: block; height: max(64svh, 420px); background: linear-gradient(0deg, rgba(11,11,12,1) 0%, rgba(11,11,12,.55) 22%, rgba(11,11,12,0) 48%); }
+  .ouverture-texte { position: relative; z-index: 2; margin-top: -132px; }
+  .ouverture h1 { font-size: clamp(30px, 8.4vw, 44px); }
+}
