@@ -514,3 +514,12 @@ h2 { font-size: clamp(32px, 3.6vw, 54px); max-width: 18em; }
   .bandeau-prix small { font-size: 13px; }
   .bandeau-prix em { grid-column: 1 / -1; justify-self: start; text-align: left; font-size: 14px; }
 }
+
+/* téléphone : les quatre étapes en grille de deux, compactes */
+@media (max-width: 860px) {
+  .etapes { grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 28px; }
+  .etapes li { padding: 18px 16px; gap: 6px; }
+  .etapes li::before { margin-bottom: 6px; }
+  .etapes h3 { font-size: 18px; }
+  .etapes p { font-size: 14px; }
+}

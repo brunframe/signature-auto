@@ -155,7 +155,7 @@
 
   // 1. l'interrupteur écrasé : prix total ou ce qu'on paie aujourd'hui
   const bas = document.getElementById("bascule"), prixP = [...document.querySelectorAll(".prix[data-tout]")], partP = [...document.querySelectorAll(".partage[data-tout]")];
-  bas.addEventListener("click", () => {
+  if (bas) bas.addEventListener("click", () => {
     const auj = bas.getAttribute("aria-checked") !== "true"; bas.classList.add("glisse"); bas.setAttribute("aria-checked", auj);
     setTimeout(() => bas.classList.remove("glisse"), 230);
     prixP.forEach(p => p.classList.add("change"));

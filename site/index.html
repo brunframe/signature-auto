@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="media/hall/film-debut.webp">
-<link rel="stylesheet" href="style.css?v=202612192355">
+<link rel="stylesheet" href="style.css?v=202612192359">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"Signature Auto","description":"Recherche de voiture sur mesure : tri des annonces, vérification de l’historique, négociation","address":{"@type":"PostalAddress","addressLocality":"Strasbourg","postalCode":"67000","addressCountry":"FR"},"telephone":"+33749875951","email":"achille.didier.672@gmail.com","areaServed":"FR","openingHours":"Mo-Sa 09:30-12:00, Mo-Sa 14:00-19:00","founder":[{"@type":"Person","name":"Tom Prince"},{"@type":"Person","name":"Achille Didier"}],"sameAs":["https://www.instagram.com/signatureauto953/"]}
 </script>
@@ -51,7 +51,7 @@
   <video class="ouverture-film" id="film-tour" muted loop playsinline preload="none" poster="media/hall/film-pose.webp" aria-hidden="true" data-src="media/hall/film-tour" width="1600" height="900" hidden></video>
   <div class="ouverture-texte">
     <h1 id="titre">Votre prochaine voiture d’occasion, <span>vérifiée avant vous.</span></h1>
-    <p class="chapo">Vous nous dites quelle voiture d’occasion vous voulez. On la cherche dans toute la France, on vérifie son passé, et on vous présente les bonnes. À partir de 49&nbsp;€.</p>
+    <p class="chapo">On la trouve, on la vérifie, vous signez. Dès 49&nbsp;€.</p>
     <form class="depart" id="depart" action="#recherche">
       <label for="depart-modele">Quelle voiture cherchez-vous ?</label>
       <div class="depart-ligne">
@@ -62,8 +62,7 @@
     <ul class="garanties">
       <li>70&nbsp;% payés seulement si vous achetez</li>
       <li>Un dossier de contrôle par voiture</li>
-      <li>Achille ou Tom vous rappelle</li>
-    </ul>
+          </ul>
   </div>
 </section>
 
@@ -75,22 +74,12 @@
 <!-- 2. La méthode -->
 <section class="methode" id="methode" aria-labelledby="titre-methode">
   <h2 id="titre-methode">Comment ça se passe</h2>
-  <p class="cest-quoi">Signature Auto est un service de recherche de voiture d’occasion. On ne vend pas de voitures : on trouve la vôtre, on la contrôle, et vous l’achetez directement au vendeur.</p>
   <ol class="etapes">
-    <li><h3>Vous décrivez</h3><p>Le modèle, le budget, ce qui est rédhibitoire. Trois écrans ou un coup de fil.</p></li>
-    <li><h3>On trie</h3><p>Toutes les annonces de France, lues une par une. Les douteuses sont écartées tout de suite.</p></li>
-    <li><h3>On vérifie</h3><p>Historique, factures, kilométrage, photos exigées du vendeur. Avant de vous déranger.</p></li>
-    <li><h3>Vous signez</h3><p>Vous allez la voir en sachant tout d’elle. Avec Premium, on vous aide aussi à négocier le prix.</p></li>
+    <li><h3>Vous décrivez</h3><p>Le modèle et le budget.</p></li>
+    <li><h3>On cherche</h3><p>Dans toute la France.</p></li>
+    <li><h3>On vérifie</h3><p>Historique, kilométrage, factures.</p></li>
+    <li><h3>Vous signez</h3><p>En sachant tout de la voiture.</p></li>
   </ol>
-</section>
-
-<section class="apport" aria-labelledby="titre-apport">
-  <h2 id="titre-apport">Ce que vous y gagnez</h2>
-  <ul>
-    <li><strong>Vos soirées</strong><span>On lit les annonces à votre place, dans toute la France. Vous ne voyez que celles qui valent le coup.</span></li>
-    <li><strong>Vos kilomètres</strong><span>Une voiture douteuse est écartée avant que vous preniez la route.</span></li>
-    <li><strong>Votre argent</strong><span>Vous savez ce que vaut la voiture, et ce qui cloche, avant d’en parler au vendeur.</span></li>
-  </ul>
 </section>
 
 <figure class="bande">
@@ -103,12 +92,10 @@
 <section class="dossier-type" id="dossier-type" aria-labelledby="titre-dossier">
   <div class="dossier-texte">
     <h2 id="titre-dossier">Un dossier de contrôle par voiture</h2>
-    <p>Chaque voiture qu’on vous présente arrive avec sa fiche de contrôle. Un point louche ? Elle sort de la liste avant que vous fassiez 300 km pour rien.</p>
+    <p>Un point louche ? La voiture sort de la liste.</p>
     <div class="constat">
       <p><strong>4 sur 10</strong> voitures contrôlées avaient un sinistre caché. L’annonce ne le dit pas.</p>
-      <p><strong>61 166 km</strong> effacés en moyenne sur un compteur trafiqué.</p>
-      <p class="astuce">Vous voulez vérifier seul ? Commencez par <a href="https://histovec.interieur.gouv.fr/" rel="noopener">HistoVec</a>, le site officiel et gratuit de l’État : demandez le rapport au vendeur avant de vous déplacer.</p>
-      <p class="source">Voitures contrôlées par carVertical en 2026 : 39,88&nbsp;% avec un sinistre, 3,22&nbsp;% avec un compteur trafiqué, 61 166 km effacés en moyenne sur ces compteurs. Cité par L’argus, 1er décembre 2026.</p>
+      <p class="source">carVertical, voitures contrôlées en 2026 (39,88&nbsp;%), cité par L’argus le 1er décembre 2026.</p>
     </div>
   </div>
   <figure class="fiche" aria-label="Exemple de dossier">
@@ -128,23 +115,11 @@
   </figure>
 </section>
 
-<!-- La garantie : le risque est pour nous -->
-<section class="garantie" aria-labelledby="titre-garantie">
-  <h2 id="titre-garantie">Le solde n’est dû que si vous achetez</h2>
-  <p>Vous réglez 30&nbsp;% pour qu’on se mette au travail : 14,70&nbsp;€, 29,70&nbsp;€ ou 59,70&nbsp;€ selon la formule. Le solde n’est dû que le jour où vous achetez une voiture qu’on vous a présentée. Sinon, on en reste là.</p>
-  <a class="bouton" href="#recherche">Trouver ma voiture</a>
-</section>
-
 <!-- 4. Les prix -->
 <section class="formules" id="formules" aria-labelledby="titre-formules">
   <div class="formules-tete">
     <h2 id="titre-formules">Trois formules, un prix fixe</h2>
-    <p>Vous payez 30&nbsp;% pour démarrer. Les 70&nbsp;% restants, seulement si vous achetez une voiture qu’on vous a présentée. Sinon, vous ne nous devez plus rien.</p>
-  </div>
-  <div class="bascule-ligne">
-    <span id="b-tout">Le prix total</span>
-    <button class="bascule" id="bascule" type="button" role="switch" aria-checked="false" aria-label="Afficher ce que je paie aujourd’hui"><span class="bascule-pouce"></span></button>
-    <span id="b-auj">Ce que je paie aujourd’hui</span>
+    <p>30&nbsp;% à la commande. Le reste seulement si vous achetez.</p>
   </div>
   <div class="formules-grille">
     <article class="formule">
@@ -169,44 +144,15 @@
       <a class="bouton bouton-creux" href="#recherche" data-formule="Premium · 199&nbsp;€">Je prends Premium</a>
     </article>
   </div>
-  <table class="compare">
-    <caption>Ce que contient chaque formule</caption>
-    <thead><tr><td></td><th scope="col">Essentielle</th><th scope="col">Complète</th><th scope="col">Premium</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Dossier de contrôle pour chaque voiture</th><td class="oui">Oui</td><td class="oui">Oui</td><td class="oui">Oui</td></tr>
-      <tr><th scope="row">Annonces sélectionnées pour vous</th><td>3 à 5</td><td>Jusqu’à 10</td><td>Les meilleures, présélectionnées</td></tr>
-      <tr><th scope="row">Comparaison des voitures</th><td class="oui">Oui</td><td class="oui">Détaillée</td><td class="oui">Détaillée</td></tr>
-      <tr><th scope="row">On contacte les vendeurs</th><td class="non">Non</td><td class="oui">Oui</td><td class="oui">Oui</td></tr>
-      <tr><th scope="row">Aide à la négociation</th><td class="non">Non</td><td class="non">Non</td><td class="oui">Oui</td></tr>
-      <tr><th scope="row">Accompagnement jusqu’à la mise en relation</th><td class="non">Non</td><td class="non">Non</td><td class="oui">Oui</td></tr>
-    </tbody>
-  </table>
-  <div class="marche">
-    <h3>Ce que coûte une recherche ailleurs</h3>
-    <table>
-      <tbody>
-        <tr><th scope="row" class="sans-coupure">Signature&nbsp;Auto</th><td>49 à 199&nbsp;€</td></tr>
-        <tr><th scope="row">Un forfait au succès</th><td>990&nbsp;€</td></tr>
-        <tr><th scope="row">Un forfait puis des honoraires</th><td>99 à 249&nbsp;€, puis 590 à 1 290&nbsp;€</td></tr>
-        <tr><th scope="row">Une commission sur la voiture</th><td>3 à 8&nbsp;% du prix</td></tr>
-      </tbody>
-    </table>
-    <p class="source">Tarifs publics de quatre services français de recherche automobile, relevés le 19 décembre 2026. Les prestations varient d’un service à l’autre (inspection sur place, livraison). Le prix de la voiture se règle toujours directement au vendeur. <a href="conditions.html">Nos conditions de vente</a>.</p>
-  </div>
+  <p class="formules-pied">Le prix de la voiture se paie au vendeur. <a href="conditions.html">Conditions de vente</a></p>
 </section>
 
 <!-- 5. La demande : la voiture d'abord, vous à la fin -->
 <section class="recherche" id="recherche" aria-labelledby="titre-recherche">
   <div class="recherche-tete">
     <h2 id="titre-recherche">Votre demande</h2>
-    <p>Trois écrans. La voiture d’abord, vos coordonnées à la fin. Vous ne payez rien ici.</p>
+    <p>Trois écrans. Rien à payer ici.</p>
     <p class="ou">Pas envie d’écrire ? <a href="tel:+33749875951">Appelez le 07 49 87 59 51</a></p>
-    <ol class="ensuite" aria-label="Ce qui se passe ensuite">
-      <li><strong>Vous envoyez.</strong> En un clic, depuis ce formulaire.</li>
-      <li><strong>On vous rappelle.</strong> Achille ou Tom, aux heures d’ouverture.</li>
-      <li><strong>On choisit la formule ensemble.</strong> Vous réglez les 30&nbsp;%.</li>
-      <li><strong>Vous recevez les voitures.</strong> Chacune avec son dossier.</li>
-    </ol>
   </div>
   <form id="questionnaire" class="questionnaire" name="demande" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="adresse-web" novalidate>
     <input type="hidden" name="form-name" value="demande">
@@ -388,7 +334,7 @@
     <div class="personne"><p><strong>Tom Prince</strong> Cofondateur</p></div>
     <div class="personne"><p><strong>Achille Didier</strong> Cofondateur</p></div>
   </div>
-  <p class="promesse">Celui qui décroche est celui qui appelle les vendeurs pour vous. Pas de standard, pas de ticket : un prénom et un numéro.</p>
+  <p class="promesse">Un seul numéro, et c’est eux qui répondent.</p>
 </section>
 
 <!-- 7. Questions -->
@@ -405,9 +351,7 @@
     <details><summary>Combien coûte une recherche ?</summary><p>Essentielle 49&nbsp;€, Complète 99&nbsp;€, Premium 199&nbsp;€. Vous payez 30&nbsp;% pour lancer la recherche ; les 70&nbsp;% restants seulement si vous achetez une voiture qu’on vous a présentée.</p></details>
     <details><summary>Le prix de la voiture passe-t-il par vous ?</summary><p>Non. Vous payez la voiture directement au vendeur. Notre formule est le seul montant que vous nous versez.</p></details>
     <details><summary>Suis-je obligé d’acheter ?</summary><p>Non. Si aucune voiture ne vous convient, vous ne payez pas le solde.</p></details>
-    <details><summary>Où cherchez-vous ?</summary><p>Partout en France, et en Europe si vous le souhaitez. Nous sommes basés à Strasbourg.</p></details>
     <details><summary>Qui contacte les vendeurs ?</summary><p>Nous, dès la formule Complète. Avec Premium, on vous aide aussi à négocier et on vous accompagne jusqu’à la mise en relation.</p></details>
-    <details><summary>Quand puis-je vous joindre ?</summary><p>Du lundi au samedi, de 9 h 30 à 12 h et de 14 h à 19 h, au 07 49 87 59 51 ou par e-mail.</p></details>
   </div>
 </section>
 
@@ -451,6 +395,6 @@
 
 <div class="appel-fixe"><a href="tel:+33749875951">Appeler</a><a href="#recherche">Trouver ma voiture</a></div>
 
-<script src="app.js?v=202612192355" defer></script>
+<script src="app.js?v=202612192359" defer></script>
 </body>
 </html>
