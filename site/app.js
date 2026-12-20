@@ -12,9 +12,18 @@
   const fa = document.getElementById("film-approche"), ft = document.getElementById("film-tour");
   // téléphone : quatre images verticales nettes qui s'enchaînent, pas de vidéo recadrée
   const portrait = document.getElementById("portrait");
+  // téléphone : la même animation, rendue au format vertical ; les images fixes restent en secours
   if (mobile() && portrait && !calme) {
-    const vues = [...portrait.querySelectorAll("img")]; let k = 0;
-    setInterval(() => { if (document.hidden) return; vues[k].classList.remove("actif"); k = (k + 1) % vues.length; vues[k].classList.add("actif"); }, 3800);
+    const va = document.getElementById("v-approche"), vt = document.getElementById("v-tour"), vues = [...portrait.querySelectorAll("img")];
+    let k = 0, diapo = null;
+    const images = () => { if (diapo) return; diapo = setInterval(() => { if (document.hidden) return; vues[k].classList.remove("actif"); k = (k + 1) % vues.length; vues[k].classList.add("actif"); }, 3800); };
+    va.src = va.dataset.src; vt.src = vt.dataset.src; vt.preload = "auto";
+    let enTour = false;
+    va.addEventListener("playing", () => portrait.classList.add("film"), { once: true });
+    va.addEventListener("ended", () => { enTour = true; vt.currentTime = 0; vt.hidden = false; vt.play().catch(() => {}); requestAnimationFrame(() => requestAnimationFrame(() => { va.hidden = true; })); });
+    va.addEventListener("error", images); vt.addEventListener("error", images);
+    va.play().catch(images);
+    new IntersectionObserver(es => es.forEach(e => { const v = enTour ? vt : va; e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }), { threshold: 0.05 }).observe(portrait);
   }
   if (!calme && !mobile()) {
     const suf = ".mp4";

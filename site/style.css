@@ -643,3 +643,9 @@ details[open] > summary::after { filter: blur(0); }
 .bouton { min-height: 56px; }
 /* (9. loi de Hick : menu du téléphone réduit à trois choix ; 10. seuil de Doherty : la demande s'affiche en moins de 400 ms) */
 @media (prefers-reduced-motion: reduce) { .masque { clip-path: none; } .pulse { animation: none; } }
+
+/* téléphone : la vidéo verticale par-dessus les images fixes, dès qu'elle joue */
+.ouverture-portrait video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s; }
+.ouverture-portrait.film video { opacity: 1; }
+.ouverture-portrait video[hidden] { display: block; visibility: hidden; }
+.ouverture-portrait::after { z-index: 1; }
